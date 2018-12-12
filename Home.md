@@ -20,6 +20,7 @@ The units used are primarily SI units along WGS84 for geographical positions whe
 **HTTPS request type**: POST
 
 ![API usage](https://github.com/TobiasLundby/sdu_utm/raw/master/graphics/register_uav.png)
+
 Table 1: Register UAV and operator API documentation
 
 ### Get UAV technical data
@@ -28,6 +29,7 @@ Table 1: Register UAV and operator API documentation
 **HTTPS request type**: GET
 
 ![API usage](https://github.com/TobiasLundby/sdu_utm/raw/master/graphics/get_uav_technical_data.png)
+
 Table 2: Get UAV technical data API documentation
 
 ### Add UAV tracking data
@@ -37,6 +39,7 @@ Table 2: Get UAV technical data API documentation
 **Recommended rate**: 1 Hz
 
 ![API usage](https://github.com/TobiasLundby/sdu_utm/raw/master/graphics/add_uav_tracking_data.png)
+
 Table 3: Add UAV tracking data API documentation
 
 ### Get UAV tracking data
@@ -45,6 +48,7 @@ Table 3: Add UAV tracking data API documentation
 **Request type**: GET
 
 ![API usage](https://github.com/TobiasLundby/sdu_utm/raw/master/graphics/get_uav_tracking_data.png)
+
 Table 4: Get UAV tracking data API documentation
 
 ### Get data
@@ -54,6 +58,7 @@ Table 4: Get UAV tracking data API documentation
 **Parameter**: data_type
 
 ![API usage](https://github.com/TobiasLundby/sdu_utm/raw/master/graphics/get_data.png)
+
 Table 5: Get data API documentation
 
 #### Error response
